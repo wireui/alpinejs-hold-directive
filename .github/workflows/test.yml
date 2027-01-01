@@ -15,10 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     name: Running Tests
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: "16.x"
+          node-version: "24.x"
       - run: |
           yarn install
           yarn lint
